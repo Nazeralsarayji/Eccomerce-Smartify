@@ -1,0 +1,2 @@
+D:/smartify/android/app/.cxx/Debug/6dd5p6o3/x86/CMakeFiles/edit_cache.dir
+D:/smartify/android/app/.cxx/Debug/6dd5p6o3/x86/CMakeFiles/rebuild_cache.dir
